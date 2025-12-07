@@ -1,0 +1,30 @@
+.home1{
+    background: linear-gradient(to right, #f68195, #ff7eb3);
+    /* height: 1000px; */
+}
+.userTable1 {
+    width: 60%;
+    /* margin: 10px auto; */
+    /* margin-left: ; */
+    padding: 50px;
+    
+   }
+  
+.userTable1 table {
+        width: 100%;
+        margin-top: 20px;
+        border: 2px solid black;
+        
+       }
+
+.userTable1 table thead th {
+        /* background-color: rgb(197, 27, 95); */
+        color:black;
+        text-align: center;
+       }
+       
+.userTable1 table tbody td {
+        padding: 10px;
+        text-align: center;
+        vertical-align: middle;
+       }

@@ -1,0 +1,73 @@
+/* Contact Page Styling */
+.contact-container {
+   /* Replace with your image path */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+/* Wrapper */
+.contact-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  /* border-radius: 10px; */
+  /* box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); */
+  /* max-width: 500px; */
+  width: 40%;
+  /* margin-left: 300px; */
+  margin-top: 20px;
+  color: white;
+}
+
+/* Form Inputs */
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 80%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  background-color: rgba(0, 0, 0, 0.2);
+  color: white;
+}
+
+/* Button */
+.contact-form button {
+  background-color: #11e3ee0a; /* Orange color */
+  color: #f43655;
+  font-size: 18px;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 80%;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #f43655;
+  color: white;
+}
+
+/* Success & Error Messages */
+.success {
+  color:green ;
+  margin-top: 10px;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
